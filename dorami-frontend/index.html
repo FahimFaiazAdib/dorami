@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff8f6">
+  <meta name="description" content="Dorami — flowers, gifts and same-day delivery in Dhaka.">
+  <title>Dorami — Flowers & Gifts in Dhaka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+
+  <div class="notice">Same-day delivery in Dhaka · Order before 4 PM</div>
+
+  <header class="header">
+    <a href="#home" class="logo">Dorami <small>দোরামি</small></a>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#about">About us</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="icon" id="searchBtn" aria-label="Search">⌕</button>
+      <button class="icon cart-open" aria-label="Open cart">🛍<b id="cartCount">0</b></button>
+      <button class="menu" id="menu" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">♥ &nbsp; Flowers. Gifts. Moments that matter.</span>
+        <h1>Dorami <em>— দোরামি</em></h1>
+        <h2>Your trusted flower & gift shop in Dhaka</h2>
+        <p>Beautiful flowers and thoughtful gifts, delivered to your loved ones anywhere in Dhaka.</p>
+        <div class="hero-buttons">
+          <a class="btn" href="#shop">Shop now <span>→</span></a>
+          <a class="btn ghost" href="#delivery">🛵 &nbsp; Same-day delivery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="perks" id="delivery">
+      <article><i>🛵</i><div><b>Fast delivery in Dhaka</b><small>Same-day delivery at your doorstep</small></div></article>
+      <article><i>💐</i><div><b>Fresh & premium flowers</b><small>Handpicked with love and care</small></div></article>
+      <article><i>🎁</i><div><b>Thoughtful gifts</b><small>Perfect for every occasion</small></div></article>
+      <article><i>♡</i><div><b>Safe & reliable</b><small>Your happiness is our priority</small></div></article>
+    </section>
+
+    <section class="section" id="occasions">
+      <div class="heading">
+        <span>Shop by category</span>
+        <h2>Find the Perfect Gift</h2>
+        <i>— ♥ —</i>
+      </div>
+      <div class="categories">
+        <a href="#shop" data-filter="Bouquets"><img src="assets/images/category-1.webp" alt="Rose bouquet"><b>Flower Bouquets</b></a>
+        <a href="#shop" data-filter="Arrangements"><img src="assets/images/category-2.webp" alt="Flower arrangement"><b>Flower Arrangements</b></a>
+        <a href="#shop" data-filter="Gift Hampers"><img src="assets/images/category-3.webp" alt="Gift hamper"><b>Gift Hampers</b></a>
+        <a href="#shop" data-filter="Soft Toys"><img src="assets/images/category-4.webp" alt="Teddy bear"><b>Soft Toys</b></a>
+        <a href="#shop" data-filter="Cakes"><img src="assets/images/category-5.webp" alt="Chocolate cake"><b>Cakes</b></a>
+        <a href="#shop" data-filter="Plants"><img src="assets/images/category-6.webp" alt="Peace lily plant"><b>Plants</b></a>
+      </div>
+    </section>
+
+    <section class="shop section" id="shop">
+      <div class="heading">
+        <span>Our favourites</span>
+        <h2>Made to Make Them Smile</h2>
+      </div>
+      <div class="shop-tools">
+        <div class="chips">
+          <button class="active" data-cat="all">All</button>
+          <button data-cat="Bouquets">Flowers</button>
+          <button data-cat="Gift Hampers">Hampers</button>
+          <button data-cat="Cakes">Cakes</button>
+          <button data-cat="Plants">Plants</button>
+        </div>
+        <label>Search <input id="search" placeholder="Try ‘roses’"></label>
+      </div>
+      <div class="products" id="products">
+        <p class="loading">Loading our collection…</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <span class="eyebrow">About Dorami</span>
+        <h2>Spreading Happiness<br>Across Dhaka</h2>
+        <p>At Dorami — দোরামি, we believe in the power of thoughtful gestures. From fresh flowers to beautiful gifts, we help you make every moment special.</p>
+        <strong>With Love, Always ♡</strong>
+      </div>
+      <img src="assets/images/category-2.webp" alt="Pink flower arrangement">
+      <div class="values">
+        <article><i>♡</i><b>Handmade with Love</b><small>Every arrangement is crafted with care.</small></article>
+        <article><i>♧</i><b>Perfect for Every Occasion</b><small>Birthdays, anniversaries and more.</small></article>
+        <article><i>🛒</i><b>Easy Online Ordering</b><small>Simple, secure and hassle-free.</small></article>
+        <article><i>☺</i><b>Delivering Smiles</b><small>Your happiness is our mission.</small></article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div>
+        <span class="eyebrow">Need something special?</span>
+        <h2>Let’s create a beautiful moment</h2>
+        <p>Tell us what you have in mind, or call us for a custom arrangement.</p>
+        <a href="tel:+8801700000000">+880 1700-000000</a>
+      </div>
+      <form id="contactForm">
+        <input name="name" placeholder="Your name" required>
+        <input name="phone" placeholder="Phone number" required>
+        <input name="email" type="email" placeholder="Email (optional)">
+        <textarea name="message" placeholder="How can we help?" required></textarea>
+        <button class="btn">Send message</button>
+        <p class="form-msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a href="#home" class="logo">Dorami <small>দোরামি</small></a>
+      <p>Flower & gift shop in Dhaka.<br>We deliver happiness.</p>
+    </div>
+    <div>
+      <b>Quick links</b>
+      <a href="#shop">Shop</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#about">About us</a>
+    </div>
+    <div>
+      <b>Customer care</b>
+      <a href="#delivery">Delivery information</a>
+      <a href="#contact">Contact us</a>
+    </div>
+    <div>
+      <b>We deliver in Dhaka</b>
+      <p>Same-day delivery available<br>Order before 4 PM</p>
+    </div>
+    <small class="copyright">© 2026 Dorami — দোরামি. All rights reserved. ♡</small>
+  </footer>
+
+  <aside class="drawer" id="cart">
+    <div class="drawer-head">
+      <h2>Your Cart</h2>
+      <button class="close" aria-label="Close">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-total">
+      <span>Subtotal</span>
+      <b id="subtotal">৳0</b>
+    </div>
+    <button class="btn wide" id="checkoutBtn">Continue to checkout</button>
+  </aside>
+  <div class="backdrop"></div>
+
+  <dialog id="checkout">
+    <button class="dialog-close" aria-label="Close">×</button>
+    
+    <div class="payment-badge">
+      <i>💵</i> Cash on Delivery (COD) Only
+    </div>
+    
+    <form id="orderForm">
+      <h2>Delivery details</h2>
+      <p>৳120 delivery charge in Dhaka (Free delivery on orders above ৳3,000).</p>
+      <input name="name" placeholder="Full name" required>
+      <input name="phone" placeholder="Phone number" required>
+      <input name="email" type="email" placeholder="Email (optional)">
+      <textarea name="address" placeholder="Full delivery address in Dhaka" required></textarea>
+      <textarea name="note" placeholder="Gift note / special delivery instructions (optional)"></textarea>
+      <button class="btn wide">Place Order (Cash on Delivery)</button>
+    </form>
+    <div class="form-msg"></div>
+  </dialog>
+
+</body>
+</html>
